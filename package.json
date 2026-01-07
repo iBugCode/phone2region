@@ -1,0 +1,30 @@
+{
+  "name": "phone2region",
+  "version": "0.0.3",
+  "description": "Mobile phone number location lookup, 手机号归属地查询",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "test": "npm run build && node dist/test.js",
+    "prepublishOnly": "npm run build"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/iBugCode/phone2region.git"
+  },
+  "author": "ibug@mail.com",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/iBugCode/phone2region/issues"
+  },
+  "homepage": "https://github.com/iBugCode/phone2region#readme",
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.3.0"
+  },
+  "files": [
+    "dist",
+    "phone.dat"
+  ]
+}
